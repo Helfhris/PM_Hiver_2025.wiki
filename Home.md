@@ -24,6 +24,7 @@
 * Système de likes sur les vidéos
 * Système de compte ?
 * Système de tags pouvant être mis sur les vidéos (Exemple: Style de dance / Difficulté)
+* Temps limité sur l'application
 
 ## Modifications:
 * Trouver une alternative dans le placement des boutons de la bottom bar
