@@ -23,8 +23,10 @@
 * Système d'enregistrement des vidéos en local pour les retrouver après coup
 * Système de likes sur les vidéos
 * Système de compte ?
+* Système de tags pouvant être mis sur les vidéos (Exemple: Style de dance / Difficulté)
 
 ## Modifications:
-* A voir avec le professeur: le feeling de la bottom bar avec les boutons de galeries n'est pas bon, discuter pour trouver une amélioration
+* Trouver une alternative dans le placement des boutons de la bottom bar
 * Précision de la vision pour les vidéos: Comment est-ce qu'on voit l'interaction avec les vidéos dans les galeries ? Tap pour pause ou un vrai player vidéo même ici ? 
 * Changement d'un thème clair à un thème sombre. (A voir à terme s'il sera le seul thème ou sélectionnable entre clair et sombre dans les paramètres du user)
+* Réfléchir à ajouter une rubrique pour aider à l'apprentissage de danses à travers des redirections vers des ressources sur internet pour approfondir si l'utilisateur le souhaite.
