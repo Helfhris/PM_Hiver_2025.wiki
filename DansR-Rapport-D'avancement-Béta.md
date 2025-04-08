@@ -14,7 +14,7 @@
 * Temps limité sur l'application
 
 * Système de reproduire une danse existante (page avec la vidéo modèle étudiable ...)
-* Système d'enregistrement des vidéos en local pour les retrouver après coup
+* (Système d'enregistrement des vidéos en local pour les retrouver après coup)
 
 # Modifications:
 Il n'y a pas eu de modification de vision ou de méthode d'implémentation. Nous avons juste rediscuté de la fonctionnalité d'un compte utilisateur et avons décidé que ce n'est pas prioritaire.
