@@ -48,6 +48,6 @@ Si je devais le refaire, je pense qu’on s’organiserait mieux dans la répart
 Bien qu'étant très satisfait du résultat, j'ai l'impression de ne pas avoir pu assez contribué à l'application même si nous sommes actuellement limité par l'hébergement trop couteux par firebase comme l'a expliqué juste avant Faye. Nous aurions sans doute pu faire quelque chose d'encore plus complet en changeant de dynamique d'apprentissage.
 Si le projet était à refaire, je pense que je passerai beaucoup plus de temps sur la phase de conception pour avoir une idée plus claire et encore plus intéressante maintenant que nous avons cette expérience (non pas que notre idée actuelle ne soit pas tout de même intéressante).
 
-L'application étant tout de même fonctionnelle et remplissant le but initiale émis, je suis quand même content de ce que nous avons pu faire durant ce trimestre.
+L'application étant tout de même fonctionnelle et remplissant le but initiale émis, je suis quand même content de ce que nous avons pu faire durant ce trimestre. Je pense aussi avoir bien repris certains éléments du cours et des exercices afin de les implémenter dans le projet (comme les cartes par exemples pour la page ressources) donc je suis content de ce côté là, ça m'a permis de mettre en pratique ce qui a été vu.
 
 **Martin**
