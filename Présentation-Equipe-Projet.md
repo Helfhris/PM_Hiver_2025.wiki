@@ -28,6 +28,7 @@ Pendant ce projet, j'ai aidé à la conception de l'application et du type d'imp
 J'ai géré la section ressources avec les cartes et les redirections vers les différents liens.
 J'ai fait le montage de la vidéo ainsi que les visuels où l'on explique l'utilisation limité de notre application.
 J'ai aussi aidé à tester l'application lorsque des ajouts avaient été faits globalement.
+Ce projet m'a permis de mieux comprendre l'architecture des applications mobiles et c'est surtout cela que je voulais apprendre afin de savoir si je voulais me diriger ou non dans ce milieu et en conclusion je laisse cette porte ouverte, cela m'a beaucoup intéressé.
 
 **Martin**
 
