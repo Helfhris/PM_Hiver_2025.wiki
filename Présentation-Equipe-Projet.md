@@ -7,6 +7,8 @@ Mon expérience initiale personnelle n’est pas extensive, que ce soit sur l’
 
 **Léo**
 
+Mon expérience initiale personnelle est inexistante sur l'informatique mobile, je n'avais pas fait de projet ni de cours dans ce domaine avant ce trimestre. Je n'utilise pas non plus tiktok comme Faye mais j'utilise d'autres applications qui utilise ce système de feed et j'ai déjà appris un peu à danser (même s'il faut que je m'y remette bientôt car ça n'a pas duré longtemps) sur Steezy justement qui est un site qui est recommandé dans l'application.
+
 **Martin**
 
 
@@ -21,6 +23,11 @@ J’ai réalisé le code concernant le **timer d’utilisation limite** de l’a
 J’ai également pu gérer **l’architecture générale** de l’application puisque j’ai fait des petits éléments à pas mal d’endroits.
 
 **Léo**
+
+Pendant ce projet, j'ai aidé à la conception de l'application et du type d'implémentations de nos différentes mécaniques.
+J'ai géré la section ressources avec les cartes et les redirections vers les différents liens.
+J'ai fait le montage de la vidéo ainsi que les visuels où l'on explique l'utilisation limité de notre application.
+J'ai aussi aidé à tester l'application lorsque des ajouts avaient été faits globalement.
 
 **Martin**
 
@@ -37,5 +44,10 @@ Si je devais faire une critique personnelle, je dirais que j’ai manqué de **c
 Si je devais le refaire, je pense qu’on s’organiserait mieux dans la répartition des tâches, pour que ce soit fait rapidement et régulièrement.
 
 **Léo**
+
+Bien qu'étant très satisfait du résultat, j'ai l'impression de ne pas avoir pu assez contribué à l'application même si nous sommes actuellement limité par l'hébergement trop couteux par firebase comme l'a expliqué juste avant Faye. Nous aurions sans doute pu faire quelque chose d'encore plus complet en changeant de dynamique d'apprentissage.
+Si le projet était à refaire, je pense que je passerai beaucoup plus de temps sur la phase de conception pour avoir une idée plus claire et encore plus intéressante maintenant que nous avons cette expérience (non pas que notre idée actuelle ne soit pas tout de même intéressante).
+
+L'application étant tout de même fonctionnelle et remplissant le but initiale émis, je suis quand même content de ce que nous avons pu faire durant ce trimestre.
 
 **Martin**
