@@ -11,6 +11,8 @@ Mon expérience initiale personnelle est inexistante sur l'informatique mobile, 
 
 **Martin**
 
+Avant ce cours, je n’avais jamais fait de développement mobile, c’était donc une vraie découverte pour moi. Mon parcours est plutôt orienté vers les systèmes embarqués, les PCB, et plus récemment le développement orienté jeux vidéo, mais je voulais justement profiter de ce cours pour toucher à un nouveau domaine.
+Je ne suis pas un utilisateur de TikTok ni de quasiment aucun réseau social, mais je m’intéresse beaucoup à l’univers des nouvelles technologies et applications de demain. Ce projet m’a intéressé parce qu’il mélangeait un aspect ludique (la danse, l’interaction) avec la technique, ce qui est toujours un bon combo pour apprendre.
 
 # Maintenant que le projet est finie, voici un bilan de chacun:
 ## Contributions  
