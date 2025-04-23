@@ -34,6 +34,8 @@ Ce projet m'a permis de mieux comprendre l'architecture des applications mobiles
 
 **Martin**
 
+J’ai conçu et développé deux écrans principaux de l’application : LearningScreen et UploadScreen. Le premier permet à l’utilisateur d’apprendre une danse en regardant une vidéo modèle, puis de s’enregistrer directement via la caméra. Une fois la vidéo personnelle enregistrée, elle est automatiquement affichée aux côtés de la vidéo modèle pour permettre une comparaison en simultané. L’utilisateur peut intervertir les vidéos par simple tap, rejouer sa performance ou choisir de la publier. L’écran UploadScreen, quant à lui permet dde publier une video depuis directement la caméra de notre téléphone ou notre galerie. J’ai géré toute la logique de capture vidéo, lecture synchronisée avec ExoPlayer, navigation entre les écrans, ainsi que la sauvegarde et la mise à jour des statuts des vidéos publiées dans un fichier JSON. Mon objectif principal était de garantir une expérience fluide et intuitive, tout en assurant la robustesse du système de gestion des vidéos.
+
 ## Autocritiques  
 **Faye**
 
